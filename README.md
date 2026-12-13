@@ -58,14 +58,14 @@ Paquete `proyecto_cafeteria_g12`:
 
 Conceptos de POO aplicados: clase abstracta, herencia, interfaz, polimorfismo, encapsulamiento (atributos privados con getters y setters que validan) y colecciones con `ArrayList`.
 
-## Manejo de excepciones (taller 3)
+## Manejo de excepciones
 
 - `StockInsuficienteException`: excepción personalizada *checked*. Se lanza al pedir más unidades de las que hay en stock.
 - `DatoInvalidoException`: excepción personalizada *unchecked*. Se lanza con cantidades menores o iguales a 0, precios menores o iguales a 0 o stock negativo.
 - `NumberFormatException`: se captura cuando el usuario escribe letras donde se espera un número. El programa avisa y vuelve a pedir el dato.
 - Se usan `try/catch`, `finally` (cierra el `Scanner` y los archivos) y `throws`. Los errores se muestran en la consola y en un cuadro de diálogo.
 
-## Archivos .DAT (taller 4)
+## Archivos .DAT
 
 - Las clases del modelo implementan `Serializable`.
 - Todos los datos se guardan en un solo archivo, `cafeteria.dat`, en la carpeta del proyecto. Se guarda automáticamente al volver a un menú.
