@@ -2,7 +2,7 @@
 
 Sistema de consola en Java para administrar una cafetería: productos, clientes, pedidos, ventas y empleados. Está pensado para el negocio (cajero o encargado), no para el cliente final. Proyecto del grupo G12 de la materia Programación Orientada a Objetos (ESPOL).
 
-**Integrantes:** _[escribir los nombres del grupo]_
+**Integrante:** _[Yautibug Moina Jessica Vanessa]_
 
 ## Qué hace
 
